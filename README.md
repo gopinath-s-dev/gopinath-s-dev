@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi, I’m Gopinath S — a Software Engineer with 2+ years of experience building CRM and SaaS web applications. I specialize in Node.js, Vue.js, and MongoDB, focusing on creating scalable, secure microservices and real-time data solutions.
+👋 Hi, I’m Gopinath S — a Software Engineer with 3+ years of experience building CRM and SaaS web applications. I specialize in Node.js, Vue.js, and MongoDB, focusing on creating scalable, secure microservices and real-time data solutions.
 
 🚀 I enjoy improving application performance, reducing costs, and ensuring data reliability through modern frameworks, caching, and API development.
 
