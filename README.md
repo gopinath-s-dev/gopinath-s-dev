@@ -1,20 +1,20 @@
 # 💫 About Me:
-👋 Hi, I’m Gopinath S — a Software Engineer with 3+ years of experience building CRM and SaaS web applications. I specialize in Node.js, Vue.js, and MongoDB, focusing on creating scalable, secure microservices and real-time data solutions.
+👋 Hi, I'm Gopinath S — a Software Engineer with 3.5+ years of experience building backend systems and full-stack CRM/SaaS applications. I currently work with Go (Golang), PostgreSQL, and PostGIS building geospatial pricing systems, alongside a strong background in Node.js, Vue.js, and MongoDB.
 
-🚀 I enjoy improving application performance, reducing costs, and ensuring data reliability through modern frameworks, caching, and API development.
+🚀 I enjoy solving backend and systems-level problems — access control, data modeling, and performance tuning — and improving reliability through modern frameworks, caching, and API design.
 
-🔧 Skilled in REST API, gRPC, OAuth 2.0, Redis, Confluent Kafka, Docker, Git, GitHub, Agile methodologies, CI/CD pipelines, Express.js, Koa.js, GraphQL, JWT, PostgreSQL, and cloud-based software development.
+🔧 Skilled in Go, REST APIs, gRPC, OAuth 2.0, JWT, Redis, Confluent Kafka, PostgreSQL, PostGIS, MongoDB, Docker, Git, GitHub, and Agile methodologies.
 
-📊 Experienced in database indexing, Atlas Search, data validation, software testing, and performance tuning.
+📊 Experienced in database schema design, indexing, Atlas Search, data validation, and performance tuning across both SQL and NoSQL systems.
 
-📂 Currently working on projects like CargoEZ, a cloud-based SaaS CRM for freight forwarding, delivering fast, reliable, and secure user experiences.
-
+📂 Currently building AOP Price at Zino Technologies, a Go-based pricing orchestration platform for Adani Cement. Previously built CargoEZ, a cloud-based SaaS CRM for freight forwarding, at Avow Solutions.
 
 ## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/gopinath-sss/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:gopi3062.sss@gmail.com) 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/gopinath-dev/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:gopi3062.sss@gmail.com)
 
 # 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens)
+![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![PostgreSQL](https://img.shields.io/badge/postgresql-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DC382D.svg?style=for-the-badge&logo=redis&logoColor=white) ![Apache Kafka](https://img.shields.io/badge/apachekafka-%23000000.svg?style=for-the-badge&logo=apachekafka&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%232496ED.svg?style=for-the-badge&logo=docker&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens)
+
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.vercel.app/api?username=gopinath-s-dev&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://nirzak-streak-stats.vercel.app/?user=gopinath-s-dev&theme=dark&hide_border=false)<br/>
