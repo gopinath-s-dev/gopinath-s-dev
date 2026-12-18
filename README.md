@@ -28,7 +28,7 @@ Tech Trailblazer, CargoEZ, 2024
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gopinath-dev/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:gopi3062.sss@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-222222?style=flat&logo=githubpages&logoColor=white)](https://gopinath-s-dev.github.io/portfolio/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-222222?style=flat&logo=githubpages&logoColor=white)](https://gopinath-s-dev.github.io/)
 
 ## 💻 Tech Stack
 
